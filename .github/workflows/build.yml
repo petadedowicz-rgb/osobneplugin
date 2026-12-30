@@ -17,14 +17,14 @@ jobs:
 
       - name: Rozpakuj
         run: |
-          unzip -o SwiatKity.zip
+          unzip -o "SwiatStaty (1).zip"
 
       - name: Zbuduj
         run: |
-          mvn -B -f SwiatKity/pom.xml clean package
+          mvn -B -f SwiatStaty/pom.xml clean package
 
       - uses: actions/upload-artifact@v4
         with:
           name: pluginy
           path: |
-            SwiatKity/target/SwiatKity.jar
+            SwiatStaty/target/SwiatStaty.jar
